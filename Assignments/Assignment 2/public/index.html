@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Express + Vanilla JS CRUD</p>
+        <h1>Library Management System</h1>
+      </div>
+      <div class="stats">
+        <div class="stat-card">
+          <span id="totalBooks">0</span>
+          <small>Total Books</small>
+        </div>
+        <div class="stat-card">
+          <span id="availableBooks">0</span>
+          <small>Available</small>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="panel form-panel">
+        <h2 id="formTitle">Add a New Book</h2>
+        <form id="bookForm">
+          <input type="hidden" id="bookId" />
+
+          <div class="field">
+            <label for="title">Title</label>
+            <input id="title" type="text" placeholder="e.g., Atomic Habits" required />
+          </div>
+
+          <div class="field">
+            <label for="author">Author</label>
+            <input id="author" type="text" placeholder="e.g., James Clear" required />
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="genre">Genre</label>
+              <input id="genre" type="text" placeholder="e.g., Productivity" required />
+            </div>
+            <div class="field">
+              <label for="year">Year</label>
+              <input id="year" type="number" min="1000" max="2100" placeholder="2018" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="status">Status</label>
+            <select id="status">
+              <option value="Available">Available</option>
+              <option value="Issued">Issued</option>
+            </select>
+          </div>
+
+          <div class="actions">
+            <button type="submit" id="submitBtn" class="btn primary">Add Book</button>
+            <button type="button" id="cancelBtn" class="btn ghost hidden">Cancel Edit</button>
+          </div>
+        </form>
+        <p id="toast" class="toast" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel table-panel">
+        <div class="table-header">
+          <h2>Book Catalog</h2>
+          <input id="searchInput" type="search" placeholder="Search by title, author, or genre..." />
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Genre</th>
+                <th>Year</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="booksTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
