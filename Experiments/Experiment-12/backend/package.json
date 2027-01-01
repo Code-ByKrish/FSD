@@ -1,0 +1,21 @@
+{
+  "name": "sms-backend",
+  "version": "1.0.0",
+  "description": "Experiment 12: Student Management System Backend (Express & MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  },
+  "author": "B.Tech CSE Sem 3",
+  "license": "ISC"
+}
