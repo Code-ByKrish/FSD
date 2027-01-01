@@ -1,0 +1,13 @@
+{
+  "name": "experiment-05-nodejs-routing",
+  "version": "1.0.0",
+  "description": "Experiment 5: Node.js Routing with GET, POST, PUT, DELETE CRUD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": ["nodejs", "routing", "crud", "http"],
+  "author": "B.Tech CSE Sem 3",
+  "license": "ISC"
+}
