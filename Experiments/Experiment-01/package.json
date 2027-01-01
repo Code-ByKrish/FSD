@@ -1,0 +1,13 @@
+{
+  "name": "experiment-01-nodejs-events",
+  "version": "1.0.0",
+  "description": "Experiment 1: Node.js Custom EventEmitter and Event Loop Demonstration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": ["nodejs", "events", "eventemitter", "event-loop"],
+  "author": "B.Tech CSE Sem 3",
+  "license": "ISC"
+}
