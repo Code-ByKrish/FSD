@@ -1,0 +1,13 @@
+{
+  "name": "experiment-02-file-system",
+  "version": "1.0.0",
+  "description": "Experiment 2: Node.js File System (fs) CRUD Operations (Sync & Async)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": ["nodejs", "fs", "crud", "sync", "async"],
+  "author": "B.Tech CSE Sem 3",
+  "license": "ISC"
+}
